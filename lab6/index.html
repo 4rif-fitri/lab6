@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main>
+        <div class="inputContainer">
+                <form action="">
+                <h3>Advanced Student Result Dashboard</h3>
+
+                <div class="inputUser">
+                    <div class="inputControl">
+                        <label for="name">Student Name</label>
+                        <input value="5" required type="text" name="name" id="inpName">
+
+
+                    <div class="inputControl">
+                        <label for="Matriknumber">Matrik Number:</label>
+                        <input value="5" required type="text" name="Matriknumber" id="inpMatriknumber">
+                    </div>
+
+                    <div class="inputControl">
+                        <label for="ass">Assignment Mark:</label>
+                        <input value="5" required type="text" name="ass" id="inpPass">
+                    </div>
+
+                    <div class="inputControl">
+                        <label for="labtext">Lab Test Mark: </label>
+                        <input value="5" required type="text" name="labtext" id="inpLabTest">
+                    </div>
+
+                    <div class="inputControl">
+                        <label for="project">Project Mark:</label>
+                        <input value="5" required type="text" name="project" id="inpProject">
+                    </div>
+
+                    <div class="inputControl">
+                        <label for="final">Final Exam Mark:</label>
+                        <input value="5" required type="text" name="final" id="inpFinal">
+                    </div>
+
+                    <div class="btn-container">
+                        <button>Add Record</button>
+                        <button>Clear Form</button>
+                    </div>
+                </div>
+                </div>
+            </form>
+            </div>
+
+        <div class="controls">
+            <h3>Controls</h3>
+            <div class="input-controls">
+                <input value="5" type="text" name="cari" id="cari" placeholder="Search By Name or Matric Number">
+            </div>
+            <div class="input-controls">
+                <select name="status" id="status">
+                    <option value="all">All</option>
+                    <option value="pass">Pass</option>
+                    <option value="fail">Fail</option>
+                </select>
+            </div>
+            <div class="btn-container">
+                <button>Lorem</button>
+                <button>Clear Record Data</button>
+            </div>
+        </div>
+
+        <div class="statistik">
+            <h3>Class Statistik</h3>
+            <h4>Total Status: <span id="totalStatus"></span></h4>
+            <h4>Pass: <span id="totalPass"></span></h4>
+            <h4>Fail: <span id="totalFail"></span></h4>
+            <h4>Class Average: <span id="avg"></span></h4>
+            <h4>Heighest Average: <span id="heightAvg"></span></h4>
+            <h4>Lowest Average: <span id="lowAvg"></span></h4>
+        </div>
+
+        <div class="studentRecord">
+            <h3>Student Record</h3>
+            <table id="table">
+                <thead>
+                    <tr>
+                        <td>No</td>
+                        <td>Name</td>
+                        <td>Matrik No</td>
+                        <td>Averge</td>
+                        <td>Grade</td>
+                        <td>Status</td>
+                        <td>Action</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>LOREM</td>
+                        <td>D0321</td>
+                        <td>33.55</td>
+                        <td>F</td>
+                        <td>FAIL</td>
+                        <td>
+                            <button>View</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr> -->
+                    <tr id="kosong">
+                        <td colspan="7">
+                            <h4>No Data Yet</h4>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="studentDetail">
+            <h3>Student Details</h3>
+            <h4>Name: <span id="name"></span></h4>
+            <h4>Matric Number: <span id="matricNo"></span></h4>
+            <h4>Assignment: <span id="ass"></span></h4>
+            <h4>Lab Test: <span id="labTest"></span></h4>
+            <h4>Project: <span id="project"></span></h4>
+            <h4>Final Exam: <span id="finalExam"></span></h4>
+            <h4>Average: <span id="average"></span></h4>
+            <h4>Garade: <span id="grade"></span></h4>
+            <h4>Status: <span id="status"></span></h4>
+
+        </div>
+    </main>
+    <script src="./app.js"></script>
+</body>
+</html>
