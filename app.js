@@ -41,6 +41,10 @@ document.getElementById("ClearSavedData").addEventListener("click", e => {
 })
 
 document.getElementById("status").addEventListener("change", e =>{
+
+	document.getElementById("searchBox").value = null
+
+
 	globalData = JSON.parse(localStorage.getItem("studentDatas"))
 	console.log(globalData);
 	console.log(e.target.value);
@@ -160,12 +164,12 @@ let showStudent = e =>{
 }
 
 let renderTable = (dt) => {
-	let tbody = document.querySelector(".table tbody")
-	tbody.innerHTML = "" 
 	if (document.querySelector('.kosong') != null) {
 		document.querySelector('.kosong').remove()
 	}
-
+	
+	let tbody = document.querySelector(".table tbody")
+	tbody.innerHTML = "" 
 	let datas
 
 	if (dt.length > 0){
@@ -271,6 +275,23 @@ let HighlightTopStudent = () => {
 		maxRow.classList.add("highlight")
 	}
 }
+
+
+document.getElementById("searchBox").addEventListener("input", function () {
+	let keyword = this.value.toLowerCase()
+	let rows = document.querySelectorAll(".table tbody tr")
+
+	rows.forEach(row => {
+		let name = row.querySelectorAll("td")[1].textContent.toLowerCase()
+		let matric = row.querySelectorAll("td")[2].textContent.toLowerCase()
+
+		if (name.includes(keyword) || matric.includes(keyword)) {
+			row.style.display = ""
+		} else {
+			row.style.display = "none"
+		}
+	})
+})
 HighlightTopStudent()
 renderStatistics()
 renderTable([])
