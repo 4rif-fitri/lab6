@@ -1,118 +1,113 @@
-*{padding: 0;margin: 0;box-sizing: border-box;}
-
-body{
-    background-color: #ececec;
-    width:100vw;
-    height: 100vh;
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
 }
 
-html{
-    font-family: Arial, Helvetica, sans-serif;
-}
-main{
-    width: 90%;
-    height: auto;
-    margin: 0.2rem auto;
-    border-radius: 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-.inputContainer,.controls,.statistik,.studentRecord,.studentDetail{
-    font-weight: bold;
-    border-radius: 14px;
-    box-shadow: 2px 2px 2px 2px rgb(226, 226, 226);
-    padding: 1rem;
-    background-color: #fff;
-}
-.inputContainer h3{
-    margin: 1rem 0;
-}
-.inputUser{
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-.inputControl{
-    margin: 0.5rem 0;
-    display: flex;
-    flex-direction: column;
-}
-.inputControl input{
-    height: 1.7rem;
-}
-.btn-container > button:nth-child(1){
-    background-color: rgb(76, 91, 255);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
-}
-.btn-container > button:nth-child(2){
-    background-color: rgb(121, 121, 121);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
+:root {
+	--back: #eaeaea;
+	--blue: #0f4cd1;
+	--red: #ff1010;
+	--gray: #a8a8a8;
 }
 
-.controls{
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+body {
+	background-color: var(--back);
+	height: 100vh;
+	font-family: Arial, Helvetica, sans-serif;
 }
-.controls > .input-controls > input,
-.controls > .input-controls > select
+
+main {
+	margin: 0 auto;
+	width: 90%;
+	height: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+.form-container,
+.control-container,
+.statistic-container,
+.table-container,
+.student-detail-container{
+	border-radius: 14px;
+	padding: 1rem;
+	background-color: #fff;
+
+}
+form {
+	margin: 0.5rem 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.9rem;
+	font-weight: 600;
+}
+
+.input-control
 {
-    padding: 0.5rem;
-    width: 100%;
-    border-radius: 5px;
-    border: 2px solid rgb(104, 104, 104);
-}
-.controls .btn-container > button:nth-child(1){
-    background-color: rgb(76, 91, 255);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
-}
-.controls .btn-container > button:nth-child(2){
-    background-color: rgb(229, 0, 0);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
+	display: flex;
+	flex-direction: column;
 }
 
-.statistik{
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
+.input-control input,
+.input-control select
+ {
+	padding: 0.5rem;
 }
-.studentRecord table{
-    margin-top: 0.5rem;
-    width: 100%;
-    padding: 1rem;
-    text-align: center;
+
+button {
+	padding: 0.5rem 1rem;
+	border-radius: 5px;
 }
-.studentRecord table thead{
-    border: 1px solid black;
+
+.submit {
+	background-color: var(--blue);
+	color: #fff;
+	border: 2px solid blue;
 }
-.studentRecord table button:nth-child(1){
-    background-color: rgb(76, 91, 255);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
-}.studentRecord table button:nth-child(2){
-    background-color: rgb(255, 30, 30);
-    border: none;
-    padding: 0.7rem;
-    border-radius: 10px;
-    color: #fff;
+
+.reset {
+	background-color: var(--gray);
+	color: #fff;
+	border: 2px solid rgb(90, 90, 90);
 }
-.studentDetail{
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+.red {
+	background-color: var(--red);
+	color: #fff;
+	border: 2px solid rgb(168, 0, 0);
+}
+.control-form{
+	margin: 1rem 0;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.statistic-group{
+	margin: 1rem 0;
+	display: flex;
+	flex-direction: column ;
+	gap: 1rem;
+}
+.table-group{
+	margin: 1rem 0;
+}
+table, thead, tbody, tr,td{
+	border-collapse: collapse;
+}
+.table{
+	width: 100%;
+	text-align: center;
+}
+.table thead tr td,
+.table tbody tr td {
+	text-align: center;
+	padding: 0.5rem;
+	border: 2px solid var(--gray);
+}
+
+.student-detail-container{
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
 }

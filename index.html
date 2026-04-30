@@ -1,135 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Record</title>
-    <link rel="stylesheet" href="./style.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Student Record</title>
+	<link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    <main>
-        <div class="inputContainer">
-                <form action="">
-                <h3>Advanced Student Result Dashboard</h3>
+	<main>
+		<div class="form-container">
+			<h3>Advanced Student Result Dashboard</h3>
+			<form action="">
+				<div class="input-control">
+					<label for="name">Student Name:</label>
+					<input type="text" name="name" id="name">
+				</div>
+				<div class="input-control">
+					<label for="matric">Matric Number:</label>
+					<input type="text" name="matric" id="matric">
+				</div>
+				<div class="input-control">
+					<label for="ass">Assignment Mark:</label>
+					<input type="text" name="ass" id="ass">
+				</div>
+				<div class="input-control">
+					<label for="labtest">Lab Test Mark:</label>
+					<input type="text" name="labtest" id="labtest">
+				</div>
+				<div class="input-control">
+					<label for="project">Project Mark:</label>
+					<input type="text" name="project" id="project">
+				</div>
+				<div class="input-control">
+					<label for="final">Final Exam Mark:</label>
+					<input type="text" name="final" id="final">
+				</div>
+				<div class="btn-control">
+					<button type="submit" class="submit">Add Student</button>
+					<button type="reset" class="reset">Clear Form</button>
+				</div>
+			</form>
+		</div>
 
-                <div class="inputUser">
-                    <div class="inputControl">
-                        <label for="name">Student Name</label>
-                        <input value="5" required type="text" name="name" id="inpName">
+		<div class="control-container">
+			<h3>Controls</h3>
+			<div class="control-form">
+				<div class="input-control">
+					<input placeholder="Search by name or matric number" type="text" name="identiti" id="identiti">
+				</div>
+				<div class="input-control">
+					<select name="status" id="status">
+						<option value="all">All</option>
+						<option value="Pass">Pass</option>
+						<option value="Fail">Fail</option>
+					</select>
+				</div>
+				<div class="btn-control">
+					<button type="submit" class="submit">Add Student</button>
+					<button type="reset" class="red">Clear Form</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="statistic-container">
+			<h3>Class Statistics</h3>
+			<div class="statistic-group">
+				<h4>Total Students: <span id="countStudent">0</span></h4>
+				<h4>Pass: <span id="countPass">0</span></h4>
+				<h4>Fail: <span id="classFail">0</span></h4>
+				<h4>Class Average: <span id="classAvg">0</span></h4>
+				<h4>Height Average: <span id="heightAvg">0</span></h4>
+				<h4>Lowest Average: <span id="lowAvg">0</span></h4>
+			</div>
+		</div>
+
+		<div class="table-container">
+			<h3>Student Records</h3>
+			<div class="table-group">
+				<table class="table">
+					<thead>
+						<tr>
+							<td>No</td>
+							<td>Name</td>
+							<td>Matric No</td>
+							<td>Average</td>
+							<td>Status</td>
+							<td>Action</td>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td colspan="6">No Data Yet</td>
+						</tr>
+						<tr>
+							<td>Lorem</td>
+							<td>Lorem</td>
+							<td>Lorem</td>
+							<td>Lorem</td>
+							<td>Lorem</td>
+							<td>
+								<button class="submit">Show</button>
+								<button class="red">Delete</button>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
 
 
-                    <div class="inputControl">
-                        <label for="Matriknumber">Matrik Number:</label>
-                        <input value="5" required type="text" name="Matriknumber" id="inpMatriknumber">
-                    </div>
+		<div class="student-detail-container">
+			<h3>Stuent Details</h3>
+			<h4>Name: <span id="stdName"></span></h4>
+			<h4>Matric Number: <span id="stdMactic"></span></h4>
+			<h4>Assignment: <span id="stdAss"></span></h4>
+			<h4>Leb Test: <span id="stdLabtest"></span></h4>
+			<h4>Project: <span id="stdProject"></span></h4>
+			<h4>Average: <span id="stdAverage"></span></h4>
+			<h4>Grade: <span id="stdGrade"></span></h4>
+			<h4>Status: <span id="stdStatus"></span></h4>
 
-                    <div class="inputControl">
-                        <label for="ass">Assignment Mark:</label>
-                        <input value="5" required type="text" name="ass" id="inpPass">
-                    </div>
+		</div>
 
-                    <div class="inputControl">
-                        <label for="labtext">Lab Test Mark: </label>
-                        <input value="5" required type="text" name="labtext" id="inpLabTest">
-                    </div>
-
-                    <div class="inputControl">
-                        <label for="project">Project Mark:</label>
-                        <input value="5" required type="text" name="project" id="inpProject">
-                    </div>
-
-                    <div class="inputControl">
-                        <label for="final">Final Exam Mark:</label>
-                        <input value="5" required type="text" name="final" id="inpFinal">
-                    </div>
-
-                    <div class="btn-container">
-                        <button>Add Record</button>
-                        <button>Clear Form</button>
-                    </div>
-                </div>
-                </div>
-            </form>
-            </div>
-
-        <div class="controls">
-            <h3>Controls</h3>
-            <div class="input-controls">
-                <input value="5" type="text" name="cari" id="cari" placeholder="Search By Name or Matric Number">
-            </div>
-            <div class="input-controls">
-                <select name="status" id="status">
-                    <option value="all">All</option>
-                    <option value="pass">Pass</option>
-                    <option value="fail">Fail</option>
-                </select>
-            </div>
-            <div class="btn-container">
-                <button>Lorem</button>
-                <button>Clear Record Data</button>
-            </div>
-        </div>
-
-        <div class="statistik">
-            <h3>Class Statistik</h3>
-            <h4>Total Status: <span id="totalStatus"></span></h4>
-            <h4>Pass: <span id="totalPass"></span></h4>
-            <h4>Fail: <span id="totalFail"></span></h4>
-            <h4>Class Average: <span id="avg"></span></h4>
-            <h4>Heighest Average: <span id="heightAvg"></span></h4>
-            <h4>Lowest Average: <span id="lowAvg"></span></h4>
-        </div>
-
-        <div class="studentRecord">
-            <h3>Student Record</h3>
-            <table id="table">
-                <thead>
-                    <tr>
-                        <td>No</td>
-                        <td>Name</td>
-                        <td>Matrik No</td>
-                        <td>Averge</td>
-                        <td>Grade</td>
-                        <td>Status</td>
-                        <td>Action</td>
-                    </tr>
-                </thead>
-                <tbody>
-                    <!-- <tr>
-                        <td>1</td>
-                        <td>LOREM</td>
-                        <td>D0321</td>
-                        <td>33.55</td>
-                        <td>F</td>
-                        <td>FAIL</td>
-                        <td>
-                            <button>View</button>
-                            <button>Delete</button>
-                        </td>
-                    </tr> -->
-                    <tr id="kosong">
-                        <td colspan="7">
-                            <h4>No Data Yet</h4>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-
-        <div class="studentDetail">
-            <h3>Student Details</h3>
-            <h4>Name: <span id="name"></span></h4>
-            <h4>Matric Number: <span id="matricNo"></span></h4>
-            <h4>Assignment: <span id="ass"></span></h4>
-            <h4>Lab Test: <span id="labTest"></span></h4>
-            <h4>Project: <span id="project"></span></h4>
-            <h4>Final Exam: <span id="finalExam"></span></h4>
-            <h4>Average: <span id="average"></span></h4>
-            <h4>Garade: <span id="grade"></span></h4>
-            <h4>Status: <span id="status"></span></h4>
-
-        </div>
-    </main>
-    <script src="./app.js"></script>
+	</main>
+	<script src="./app.js"></script>
 </body>
+
 </html>
