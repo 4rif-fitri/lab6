@@ -29,6 +29,15 @@ document.getElementById("ClearSavedData").addEventListener("click", e => {
 	document.getElementById("heightAvg").textContent = 0
 	document.getElementById("lowAvg").textContent = 0
 	document.getElementById("countStudent").textContent = 0
+
+	document.getElementById("stdName").textContent = ""
+	document.getElementById("stdMactic").textContent = ""
+	document.getElementById("stdAss").textContent = ""
+	document.getElementById("stdLabtest").textContent = ""
+	document.getElementById("stdProject").textContent = ""
+	document.getElementById("stdAverage").textContent = ""
+	document.getElementById("stdGrade").textContent = ""
+	document.getElementById("stdStatus").textContent = ""
 })
 
 document.getElementById("status").addEventListener("change", e =>{
@@ -223,6 +232,7 @@ let renderTable = (dt) => {
 		tr.appendChild(td6)
 		
 		tbody.appendChild(tr)
+		HighlightTopStudent()
 	});
 	
 }
@@ -237,5 +247,30 @@ let renderStatistics = () => {
 	document.getElementById("heightAvg").textContent = Math.max(...datas.map(data => data.average))
 	document.getElementById("lowAvg").textContent = Math.min(...datas.map(data => data.average))
 }
+let HighlightTopStudent = () => {
+	let trs = document.querySelectorAll(".table tbody > tr")
+
+	if (trs.length === 0) return
+	if (trs[0].classList.contains("kosong")) return
+
+	let max = -Infinity
+	let maxRow = null
+
+	trs.forEach(tr => {
+		let avg = parseFloat(tr.querySelectorAll("td")[3].textContent)
+
+		if (avg > max) {
+			max = avg
+			maxRow = tr
+		}
+	})
+
+	trs.forEach(tr => tr.classList.remove("highlight"))
+
+	if (maxRow) {
+		maxRow.classList.add("highlight")
+	}
+}
+HighlightTopStudent()
 renderStatistics()
 renderTable([])

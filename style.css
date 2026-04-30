@@ -113,3 +113,7 @@ table, thead, tbody, tr,td{
 	flex-direction: column;
 	gap: 1rem;
 }
+
+.highlight{
+	background-color: lightgoldenrodyellow;
+}
