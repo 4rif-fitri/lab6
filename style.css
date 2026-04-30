@@ -55,6 +55,8 @@ form {
 	padding: 0.5rem;
 }
 
+input{font-size: 18px;}
+
 button {
 	padding: 0.5rem 1rem;
 	border-radius: 5px;

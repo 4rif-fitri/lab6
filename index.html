@@ -15,27 +15,28 @@
 			<form action="">
 				<div class="input-control">
 					<label for="name">Student Name:</label>
-					<input type="text" name="name" id="name">
+					<input required min="0" max="100" required min="0" max="100" type="text" name="name" id="name"
+						value="LOREM">
 				</div>
 				<div class="input-control">
 					<label for="matric">Matric Number:</label>
-					<input type="text" name="matric" id="matric">
+					<input required min="0" max="100" type="text" name="matric" id="matric" value="D032410321">
 				</div>
 				<div class="input-control">
 					<label for="ass">Assignment Mark:</label>
-					<input type="text" name="ass" id="ass">
+					<input required min="0" max="100" type="text" name="ass" id="ass" value="10">
 				</div>
 				<div class="input-control">
 					<label for="labtest">Lab Test Mark:</label>
-					<input type="text" name="labtest" id="labtest">
+					<input required min="0" max="100" type="text" name="labtest" id="labtest" value="10">
 				</div>
 				<div class="input-control">
 					<label for="project">Project Mark:</label>
-					<input type="text" name="project" id="project">
+					<input required min="0" max="100" type="text" name="project" id="project" value="10">
 				</div>
 				<div class="input-control">
 					<label for="final">Final Exam Mark:</label>
-					<input type="text" name="final" id="final">
+					<input required min="0" max="100" type="text" name="final" id="final" value="10">
 				</div>
 				<div class="btn-control">
 					<button type="submit" class="submit">Add Student</button>
@@ -52,15 +53,15 @@
 				</div>
 				<div class="input-control">
 					<select name="status" id="status">
-						<option value="all">All</option>
-						<option value="Pass">Pass</option>
-						<option value="Fail">Fail</option>
+						<option value="ALL">ALL</option>
+						<option value="PASS">PASS</option>
+						<option value="FAIL">FAIL</option>
 					</select>
 				</div>
-				<div class="btn-control">
+				<!-- <div class="btn-control">
 					<button type="submit" class="submit">Add Student</button>
 					<button type="reset" class="red">Clear Form</button>
-				</div>
+				</div> -->
 			</div>
 		</div>
 
@@ -86,15 +87,16 @@
 							<td>Name</td>
 							<td>Matric No</td>
 							<td>Average</td>
+							<td>Grade</td>
 							<td>Status</td>
 							<td>Action</td>
 						</tr>
 					</thead>
 					<tbody>
-						<tr>
-							<td colspan="6">No Data Yet</td>
+						<tr class="kosong">
+							<td colspan="7">No Data Yet</td>
 						</tr>
-						<tr>
+						<!-- <tr>
 							<td>Lorem</td>
 							<td>Lorem</td>
 							<td>Lorem</td>
@@ -104,9 +106,12 @@
 								<button class="submit">Show</button>
 								<button class="red">Delete</button>
 							</td>
-						</tr>
+						</tr> -->
 					</tbody>
 				</table>
+			</div>
+			<div class="btn-control">
+				<button id="ClearSavedData" class="red">Clear Saved Data</button>
 			</div>
 		</div>
 
